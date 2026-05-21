@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: irshad-artist-portfolio
+    runtime: static
+    rootDir: .
+    staticPublishPath: .
