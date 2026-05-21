@@ -47,13 +47,13 @@ a {
 .site-header {
   position: sticky;
   top: 0;
-  z-index: 20;
+  z-index: 100;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 22px;
   padding: 18px clamp(20px, 4vw, 58px);
-  background: rgba(245, 240, 232, 0.92);
+  background: rgba(245, 240, 232, 0.96);
   border-bottom: 1px solid rgba(221, 212, 201, 0.9);
   box-shadow: 0 10px 34px rgba(36, 29, 24, 0.06);
   backdrop-filter: blur(18px);
@@ -545,7 +545,6 @@ h1 {
   }
 
   .site-header {
-    position: static;
     align-items: flex-start;
     flex-direction: column;
     padding: 16px 18px;
