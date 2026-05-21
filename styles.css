@@ -55,6 +55,7 @@ a {
   padding: 18px clamp(20px, 4vw, 58px);
   background: rgba(245, 240, 232, 0.92);
   border-bottom: 1px solid rgba(221, 212, 201, 0.9);
+  box-shadow: 0 10px 34px rgba(36, 29, 24, 0.06);
   backdrop-filter: blur(18px);
 }
 
@@ -130,8 +131,8 @@ nav a.active {
   z-index: 0;
   background-position: center;
   background-size: cover;
-  opacity: 0.42;
-  filter: grayscale(1) contrast(1.28) brightness(0.74);
+  opacity: 0.56;
+  filter: grayscale(1) contrast(1.42) brightness(0.58);
 }
 
 .home-hero .hero-bg {
@@ -156,7 +157,7 @@ nav a.active {
   position: absolute;
   inset: 0;
   z-index: 1;
-  background: linear-gradient(90deg, rgba(245, 240, 232, 0.88), rgba(245, 240, 232, 0.55) 58%, rgba(245, 240, 232, 0.16));
+  background: linear-gradient(90deg, rgba(245, 240, 232, 0.82), rgba(245, 240, 232, 0.46) 58%, rgba(245, 240, 232, 0.08));
 }
 
 .hero-copy,
@@ -338,6 +339,13 @@ h1 {
   background: var(--paper-soft);
   border: 1px solid var(--line);
   box-shadow: 0 16px 44px rgba(31, 25, 20, 0.08);
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+
+.art-card:hover {
+  border-color: rgba(163, 67, 38, 0.38);
+  box-shadow: 0 24px 64px rgba(31, 25, 20, 0.14);
+  transform: translateY(-3px);
 }
 
 .work-gallery .art-card {
@@ -358,7 +366,9 @@ h1 {
   min-height: 300px;
   padding: 0;
   border: 0;
-  background: var(--charcoal);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(0, 0, 0, 0.14)),
+    var(--charcoal);
   cursor: zoom-in;
   overflow: hidden;
 }
@@ -368,6 +378,7 @@ h1 {
   height: 100%;
   object-fit: cover;
   object-position: center;
+  padding: 0;
   transition: transform 320ms ease, filter 320ms ease;
 }
 
@@ -415,7 +426,7 @@ h1 {
 .cta-bg {
   background-image: url("assets/gallery/artwork-12.jpg");
   background-position: center 42%;
-  opacity: 0.44;
+  opacity: 0.58;
 }
 
 .gallery-toolbar {
@@ -549,6 +560,23 @@ h1 {
   .page-hero {
     min-height: 72vh;
     padding: 48px 20px;
+  }
+
+  .hero-bg,
+  .cta-bg {
+    background-size: 190% auto;
+    opacity: 0.62;
+    filter: grayscale(1) contrast(1.5) brightness(0.54);
+  }
+
+  .home-hero .hero-bg,
+  .work-hero .hero-bg,
+  .contact-hero .hero-bg {
+    background-position: center 24%;
+  }
+
+  .cta-bg {
+    background-position: center 30%;
   }
 
   h1,
